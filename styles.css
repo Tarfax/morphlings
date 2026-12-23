@@ -41,11 +41,11 @@ h1 em,.eyebrow,.brand,.text-link,.button,.button.small,.sample,.sample:hover,.st
 nav a:hover,footer a:hover{color:var(--highlight)}
 /* Center the opening section. */
 .hero-content{text-align:center;display:flex;flex-direction:column;align-items:center}
-.hero-content .logo{margin:0 auto 20px;width:min(510px,95%);height:auto}
+.hero-content .logo{margin:0 auto 20px;width:min(765px,100%);height:auto}
 .hero-content .intro{margin-left:auto;margin-right:auto}
 .hero-content .actions{justify-content:center}
 .hero{background:linear-gradient(0deg,#111210,transparent 65%),linear-gradient(#11121085,#111210aa),url('hero.avif') center/cover no-repeat}
-@media(max-width:760px){.hero-content .logo{margin:0 auto 20px;width:min(510px,95%);height:auto}.hero{background-position:center}}
+@media(max-width:760px){.hero-content .logo{margin:0 auto 20px;width:min(765px,100%);height:auto}.hero{background-position:center}}
 @media(max-width:760px){
   header{justify-content:center;gap:12px}
   header .button.small{display:none}

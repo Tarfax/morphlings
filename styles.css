@@ -53,3 +53,11 @@ nav a:hover,footer a:hover{color:var(--highlight)}
   h1,.eyebrow{text-wrap:balance}
   .eyebrow{font-size:clamp(10px,2.8vw,12px);letter-spacing:.13em}
 }
+
+.about{background:linear-gradient(#111210aa,#111210 460px),url(hero.avif) center top/cover;background-size:100% 100%,cover;background-repeat:no-repeat}
+.about article{width:min(740px,88%);margin:auto;padding:clamp(54px,8vw,112px) 0}
+.about h1{font-size:clamp(36px,5vw,56px);text-wrap:balance}
+.about h2{margin:1.3em 0 .6em;font-size:clamp(28px,4vw,38px)}
+.about p:not(.eyebrow){line-height:1.75;margin-bottom:1.3em;color:#e3e1da}
+.about img{width:100%;margin:2em auto;border:1px solid var(--line)}
+nav [aria-current]{text-decoration:underline;text-decoration-color:#c49b58;text-underline-offset:6px}

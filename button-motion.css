@@ -1,0 +1,6 @@
+/* Fixed-size, softly shaded marks moving around a metallic frame. */
+.sample{position:relative;--rim:linear-gradient(135deg,#9d743a,#e2b96f 35%,#b18542 65%,#9d743a);background:linear-gradient(#25271f,#141611) padding-box,var(--rim) border-box!important;border-color:transparent!important}
+.sample:hover{animation:none!important;background:linear-gradient(#2a2c22,#171a12) padding-box,var(--rim) border-box!important}
+.border-shading{position:absolute;left:-3px;top:-3px;width:calc(100% + 6px);height:calc(100% + 6px);pointer-events:none;overflow:visible}
+.border-shading .shadow{fill:none;stroke:#49301a;stroke-width:12}
+.border-shading .shadow{stroke:#3c2817;stroke-width:36}
